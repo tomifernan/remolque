@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+     <script src="script.js" defer></script>
+    <title>Document</title>
+</head>
+<body>
+
+      <header>
+        <div class="logo">
+            <h1 style="color: orange;">Auxilio Mecanico Zabala</h1>
+        </div>
+        <nav id="nav">
+            <a href="#hero">Inicio</a>
+            <a href="#inicio">Sobre nosotros</a>
+            <a href="#contacto">Contacto</a>
+        </nav>
+        <div class="menu-toggle" id="menu-toggle">
+            <i class="fa-solid fa-bars"></i>
+        </div>
+    </header>
+   <section id ="hero">
+    <h1 style="color: orange;">Auxilio mecanico en San Nicolas</h1>
+    <button 
+  style="
+    background-color: orange; 
+    border: none; 
+    border-radius: 12px; 
+    padding: 15px 30px; 
+    font-size: 20px; 
+    font-weight: bold; 
+    cursor: pointer; 
+    transition: all 0.3s ease;
+  "
+  onmouseover="this.style.backgroundColor='#1ebe5d'; this.style.transform='scale(1.05)';"
+  onmouseout="this.style.backgroundColor='#25D366'; this.style.transform='scale(1)';"
+>
+  <a href="https://wa.me/3364545718" style="
+    text-decoration: none; 
+    color: black;
+    display: inline-block;
+  ">
+    Contactanos
+  </a>
+</button>
+
+    </section>
+
+    <section id="inicio">
+        <h2 style="color: orange;">Sobre nosotros</h2>
+        <p style="font-weight: bold; text-align:center; color: orange;">En auxilios y remolques Zabala ofrecemos servicios de atencion las 24 Horas de los 7 dias de la semana. principalmente trabajamos en las rutas 9, 188 y 90, pero tambien llegamos en todo el pais.<br><br>
+            El taller esta ubicado en San Nicolas de los Arroyos.</p>
+
+    </section>
+
+       <section id="contacto">
+        <h2 style="color: orange;">¡Contactame!</h2>
+        <div class="redes">
+            <a href="https://wa.me/3364545718" target="_blank">
+                <i class="fa-brands fa-whatsapp"></i>Whatsapp
+            </a>
+            <br><br>
+            <h3>Telefono: 3364545718</h3>
+            <br><br>
+            <h3>Direccion: Juan b justo 1038, San Nicolas de los Arroyos</h3>
+        </div>
+    </section>
+    
+
+
+     <footer style="color: orange;">
+        &copy; 2025 Auxilio y remolque de vehiculos zabala | Todos los derechos reservados.
+    </footer>
+
+    <script>
+        const toggle = document.getElementById('menu-toggle');
+        const nav = document.getElementById('nav');
+        const links = nav.querySelectorAll('a');
+
+        toggle.addEventListener('click', () => {
+            nav.classList.toggle('active');
+        });
+
+        links.forEach(link => {
+            link.addEventListener('click', () => {
+                if (nav.classList.contains('active')) {
+                    nav.classList.remove('active');
+                }
+            });
+        });
+    </script>
+</body>
+</html>
